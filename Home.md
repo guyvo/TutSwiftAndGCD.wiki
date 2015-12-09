@@ -1,4 +1,6 @@
 #Welcome to the TutSwiftAndGCD wiki!
 ## Author Guy Van Overtveldt
 ### Explaining the code high level
-`    class Customer{}`
+Building of a shop simulation using swift classes and protocols GCD is used to simulate async and sync queues in shop The view is simple text based and uses ncurses dynamic library
+
+Swift version 2.1 Deployment on OSX 10.11
